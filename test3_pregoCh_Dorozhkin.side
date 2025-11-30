@@ -1,0 +1,114 @@
+{
+  "id": "bfa296c2-0d23-40ec-9e2c-5a3abc00be1e",
+  "version": "2.0",
+  "name": "test3_pregoCh",
+  "url": "https://prego.ua",
+  "tests": [{
+    "id": "3bf59007-c908-4c66-bc18-b2a1c17b4f3a",
+    "name": "test3_pregoCh",
+    "commands": [{
+      "id": "995d4972-17df-4b2c-b090-dfc20f0c3331",
+      "comment": "",
+      "command": "open",
+      "target": "/ru/magaziny",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f67075df-a8d9-4c11-a83d-fb05b04ad660",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1382x754",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "64ab8a4e-1efe-4720-a6fa-748932548c9c",
+      "comment": "",
+      "command": "click",
+      "target": "id=searchFormQueryInput",
+      "targets": [
+        ["id=searchFormQueryInput", "id"],
+        ["css=#searchFormQueryInput", "css:finder"],
+        ["xpath=//input[@id='searchFormQueryInput']", "xpath:attributes"],
+        ["xpath=//form[@id='searchForm']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e5327239-86aa-4bfe-b926-60e818044d94",
+      "comment": "",
+      "command": "type",
+      "target": "id=searchFormQueryInput",
+      "targets": [
+        ["id=searchFormQueryInput", "id"],
+        ["css=#searchFormQueryInput", "css:finder"],
+        ["xpath=//input[@id='searchFormQueryInput']", "xpath:attributes"],
+        ["xpath=//form[@id='searchForm']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "обувь"
+    }, {
+      "id": "00b248f1-da3b-4a10-aca2-e547e345b339",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "id=searchFormQueryInput",
+      "targets": [
+        ["id=searchFormQueryInput", "id"],
+        ["css=#searchFormQueryInput", "css:finder"],
+        ["xpath=//input[@id='searchFormQueryInput']", "xpath:attributes"],
+        ["xpath=//form[@id='searchForm']/input", "xpath:idRelative"],
+        ["xpath=//input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "9c20e357-f1e1-472c-8264-1d013d29acdc",
+      "comment": "",
+      "command": "click",
+      "target": "css=.\\_result:nth-child(1) .active",
+      "targets": [
+        ["css=.\\_result:nth-child(1) .active", "css:finder"],
+        ["xpath=//img[contains(@src,'https://static.prego.ua/photo?n=bb8f23f3-101a-4fda-a5df-4d0615278043.jpg&s=120&q=80')]", "xpath:img"],
+        ["xpath=//div[2]/div[2]/div/a/img", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "a38e1c1a-2d9f-432f-a0db-b0695547b81c",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=.cart-checkout_out",
+      "targets": [
+        ["css=.cart-checkout_out", "css:finder"],
+        ["xpath=//button[@onclick=\"location.href = '/ru/checkout';\"]", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "21e18c27-70e2-40af-ae59-bb0ba99bce6f",
+      "comment": "",
+      "command": "mouseOut",
+      "target": "css=.cart-checkout_out",
+      "targets": [
+        ["css=.cart-checkout_out", "css:finder"],
+        ["xpath=//button[@onclick=\"location.href = '/ru/checkout';\"]", "xpath:attributes"],
+        ["xpath=//div[2]/button", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d931ff42-e83c-4f0b-a4ef-43de57dd39f7",
+      "comment": "",
+      "command": "close",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7141bcb3-ab9e-4182-be56-ab4241a5011e",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["3bf59007-c908-4c66-bc18-b2a1c17b4f3a"]
+  }],
+  "urls": ["https://prego.ua/"],
+  "plugins": []
+}
